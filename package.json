@@ -1,0 +1,13 @@
+﻿{
+  "name": "com.chakarot.atlas-minigame-conveyorsorter",
+  "version": "1.0.0",
+  "displayName": "Atlas Minigame Conveyor Sorter",
+  "description": "ConveyorSorter minigame for Project Atlas",
+  "unity": "2022.3",
+  "author": {
+    "name": "Chakarot"
+  },
+  "dependencies": {
+    "com.chakarot.atlas-minikit": "https://github.com/Chakarot/Atlas-MiniKit.git"
+  }
+}

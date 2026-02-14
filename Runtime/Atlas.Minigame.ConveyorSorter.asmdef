@@ -1,0 +1,17 @@
+{
+    "name": "Atlas.Minigame.ConveyorSorter",
+    "rootNamespace": "Atlas.Minigame.ConveyorSorter",
+    "references": [
+        "Atlas.MiniKit",
+        "UniTask"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
